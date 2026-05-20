@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+missingno
+ydata-profiling
+reportlab
+plotly
+openpyxl
